@@ -1,6 +1,6 @@
 # Nathalie Adu-Gyamfi
 
-### `Computer Science @ Ashesi University` · `Software Engineering` · `Product`
+### `Computer Science @ Ashesi University` · `Software Engineering` · `Product` · `Full Stack Intern`
 
 > **Building strong fundamentals. Turning ideas into things people can use.**
 
