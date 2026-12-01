@@ -1,194 +1,191 @@
 # Nathalie Adu-Gyamfi
 
-### `Computer Science @ Ashesi University` · `Software Engineering` · `Product` ·  `Full Stack Intern`
+**Computer Science Student at Ashesi University | Software Engineering | Data Analytics | Product Development**
 
-> **Building strong fundamentals. Turning ideas into things people can use.**
+I am a Computer Science student interested in building technology, analysing data, and developing solutions to real-world problems. My interests span software engineering, statistical analysis, product development, and applied research.
 
----
+I approach technology through three complementary disciplines: understanding problems through research and data, developing solutions through engineering, and evaluating their potential through product thinking.
 
-## `01` — WHO I AM
-
-I'm **Nathalie Adu-Gyamfi**, a Computer Science student at **Ashesi University** in Ghana.
-
-I'm interested in the part of technology where **strong fundamentals meet real products**: understanding a problem, breaking it down, designing a solution, and eventually turning that solution into something people can actually use.
-
-Right now, I'm deliberately building from the ground up:
-
-**programming → data structures & algorithms → mathematics → software engineering → systems → products.**
-
-I'm not trying to learn every technology at once.
-
-I'm trying to understand **how to build.**
+My current focus is strengthening my foundations in computer science, mathematics, statistics, and analytical problem-solving while applying these skills through independent projects and collaborative work.
 
 ---
 
-## `02` — MY INTEREST
+## PROFILE
 
-```text
-                         NATHALIE
-                            │
-             ┌──────────────┼──────────────┐
-             │              │              │
-        ENGINEERING       MATH           PRODUCT
-             │              │              │
-          Python           Calc          PM
-          Java             Statistics    UX
-          DSA              Discrete      TPM
-          OOP              Logic         Research
-             │              │              │
-             └──────────────┼──────────────┘
-                            │
-                       REAL PROJECTS
-```
+My technical interests centre on the intersection of software engineering, data analytics, and product development.
 
-### Current focus
+**Software Engineering**
+Developing strong foundations in programming, data structures and algorithms, object-oriented programming, and software design.
 
-* 🧠 **Data Structures & Algorithms**
-* 🐍 **Python**
-* ☕ **Java & Object-Oriented Programming**
-* 🌐 **Web Development**
-* 📐 **Mathematics & Statistics**
-* 🧩 **Software Engineering**
-* 📦 **Product Management & Product Development**
+**Data Analytics & Statistical Research**
+Exploring how data can be collected, prepared, analysed, visualised, and interpreted to support evidence-based decisions. Currently developing practical experience in R, statistical analysis, and quantitative research.
+
+**Product Development**
+Understanding user needs, conducting research, translating problems into requirements, and evaluating solutions from both technical and business perspectives.
+
+**Applied Research**
+Developing the ability to investigate complex problems, formulate research questions, evaluate evidence, and communicate findings through structured analysis.
 
 ---
 
-## `03` — WORK EXPERIENCE
+## EXPERIENCE & PROFESSIONAL DEVELOPMENT
 
-### **Black Venture Capital Consortium (BVCC)**
+### Black Venture Capital Consortium (BVCC)
+**Product Management Program Participant** | Remote | September 2026 – Present
 
-`Product Management Program Participant` · `Remote` · `Sep 2026 – Present`
+Participating in a product management programme focused on applying product development principles to real-world problems.
 
-Developing a portfolio-ready product strategy and requirements project through applied coursework, product exercises, and industry-led sessions.
+- Developing an understanding of product discovery, strategy, requirements definition, and product development.
+- Applying structured problem-solving and research techniques to product challenges.
+- Developing experience in translating user and market needs into actionable product considerations.
 
-`Product Strategy` `Product Requirements` `Research` `Product Development`
+**Focus:** Product Strategy · Product Research · Requirements Analysis · Product Development
 
----
+### LinkedInOrLeftOut (LILO)
+**Software Engineering Fellow** | June 2026 – September 2026
 
-### **LinkedInOrLeftOut (LILO)**
+Selected for a 12-week technical accelerator focused on strengthening foundational software engineering skills.
 
-`Software Engineering Fellow` · `San Francisco, CA, USA` · `Jun 2026 – Sep 2026`
+- Studied data structures and algorithms through structured technical exercises.
+- Developed algorithmic problem-solving and computational reasoning skills.
+- Practised analysing problems, evaluating solution approaches, and considering computational efficiency.
 
-Selected for a competitive **12-week technical accelerator** focused on developing strong foundations in **Data Structures & Algorithms** and technical problem solving.
+**Focus:** Python · Data Structures · Algorithms · Computational Thinking
 
-Worked through algorithmic problem solving with an emphasis on understanding computational efficiency, optimizing solutions, and building the reasoning required for software engineering interviews.
+### ICON Train Smarter
+**Technology & Marketing Intern** | February 2026 – May 2026
 
-`Python` `Data Structures` `Algorithms` `Problem Solving`
+Contributed to research and product-related activities within an educational technology environment.
 
----
+- Conducted research to support AI-powered learning initiatives and digital growth.
+- Analysed EdTech market trends and translated findings into more than five product feature recommendations.
+- Explored opportunities involving AI automation, learner engagement, and user retention.
+- Contributed to discussions on how technology and product decisions could improve the learning experience.
 
-### **ICON Train Smarter**
-
-`Tech & Marketing Intern` · `Gillingham, United Kingdom` · `Feb 2026 – May 2026`
-
-Worked at the intersection of **technology, research, marketing, and product development** within an EdTech environment.
-
-* Conducted data-driven research to support AI-powered learning initiatives and digital growth.
-* Analyzed EdTech market trends and translated findings into **5+ product feature recommendations** focused on AI automation and user retention.
-* Explored how technology and product decisions could improve the learner experience.
-
-`Market Research` `EdTech` `AI` `Product Research` `Data Analysis`
-
----
-
-## `04` — THE ENGINEERING JOURNEY
-
-This profile is basically the **public record of that progression.**
+**Focus:** Market Research · Data Analysis · EdTech · AI · Product Research
 
 ---
 
-## `05` — THINGS I'VE BUILT
+## SELECTED PROJECTS
 
-### 🥬 Purion
+### Wnba_impact_uncertainty
+**Independent Statistical Research Project** | December 2026 – Present
 
-**Food Safety You Can Trust**
+An ongoing quantitative research project investigating the reliability, uncertainty, and stability of WNBA player-impact estimates across multiple seasons.
 
-A food-safety verification concept designed around making product safety information more accessible through **QR and USSD**.
+The research examines how playing-time exposure, player roles, statistical modelling approaches, and seasonal variation influence the interpretation of player-impact estimates and rankings.
 
-Built through an entrepreneurship and design project, exploring the intersection of **technology, accessibility, business, research, and public impact**.
+**Research question:**
 
-`Product Design` `Research` `Entrepreneurship`
+How reliable and stable are WNBA player-impact estimates across different seasons, playing-time exposures, player roles, and statistical modelling approaches?
 
----
+**Planned analytical areas:**
+- Descriptive and exploratory data analysis.
+- Statistical distributions and player-level comparisons.
+- Correlation and regression analysis.
+- Resampling and uncertainty estimation.
+- Model sensitivity and ranking stability.
+- Statistical visualisation and research reporting.
 
-### 🌐 Ole — Our Ladder, Extended.
+**Tools:** R · Statistical Analysis · Data Visualisation · Git · GitHub
 
-**Student-to-student university guidance.**
+*Research design and project development are underway.*
 
-Ole is built around one simple idea:
+**Focus:** Product Development · User Research · Entrepreneurship · Technology for Social Impact
 
-> **People who have already made the climb can reach back and extend the ladder to those still climbing.**
+### Ole — Our Ladder, Extended
+**Founder | Education Technology & University Guidance**
 
-Ole connects prospective university applicants with current students who can share first-hand experiences, provide application and essay guidance, answer questions, and help applicants navigate university admissions with insight that goes beyond what a university website can offer.
+A student-to-student university guidance initiative connecting prospective applicants with current university students who can provide practical, experience-based admissions support.
 
-Starting with universities in Ghana and expanding across Africa, Ole aims to make university admissions **more human, accessible, and informed.**
+Ole aims to make university guidance more accessible by creating opportunities for students to share insights on applications, essays, university experiences, and the transition into higher education.
 
-`HTML` `CSS` `JavaScript` `Product Thinking`
+The initiative begins with universities in Ghana, with a broader ambition to expand across Africa.
 
----
-
-## `06` — TECHNICAL TOOLBOX
-
-### Languages
-
-`Python` · `Java` · `JavaScript` · `HTML` · `CSS`
-
-### Engineering
-
-`Data Structures & Algorithms` · `Object-Oriented Programming` · `Git` · `GitHub`
-
-### Web
-
-`HTML` · `CSS` · `JavaScript` · `React` · `Vite`
-
-### Currently learning
-
-`Java DSA` · `Full-Stack Development` · `Calculus` · `Discrete Mathematics` · `Statistics`
-
-### Liberal Arts
-
-`Economics` · `Foundations of Design` · `Entrepreneurship`
+**Focus:** Entrepreneurship · Product Strategy · Education · Community Building · Web Development
 
 ---
 
-## `07` — EDUCATION
+## TECHNICAL SKILLS
 
-### **Ashesi University**
+### Programming Languages
+- Python
+- Java
+- JavaScript
+- HTML
+- CSS
 
-`BSc Computer Science` · `2025 – 2029`
+### Software Engineering
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Algorithmic Problem-Solving
+- Git and GitHub
+- Web Development
 
-Building a foundation across computer science, mathematics, design, entrepreneurship, economics, leadership, and quantitative reasoning.
+### Data Analytics & Statistics
+- R Programming — developing proficiency
+- Descriptive Statistics
+- Exploratory Data Analysis
+- Statistical Reasoning
+- Data Interpretation
+- Quantitative Research
+- Data Visualisation — developing proficiency
 
-### **Stanford Code in Place**
+### Product & Research
+- Product Research
+- Market Analysis
+- Requirements Analysis
+- Product Strategy
+- User Research
+- Technical Communication
 
-`2026`
-
-Completed the six-week CS106A-style program, working through programming fundamentals including control flow, loops, functions, graphics, lists, dictionaries, and problem solving.
+### Current Areas of Development
+- Statistical Inference and Probability
+- Regression Analysis
+- Data Structures and Algorithms
+- Java and Object-Oriented Programming
+- Database Systems
+- Calculus and Discrete Mathematics
+- Reproducible Statistical Research
 
 ---
 
-## `08` — BEYOND CODE
+## EDUCATION
 
-Computer science is only one part of what I'm interested in.
+### Ashesi University
+**Bachelor of Science in Computer Science** | 2025 – 2029
 
-I'm also exploring:
+Developing a multidisciplinary foundation in computer science, mathematics, quantitative reasoning, design, entrepreneurship, economics, and leadership.
 
-**Product Management**
-How products are researched, designed, prioritized, built, and brought to users.
+### Stanford University — Code in Place
+**Programming Participant** | 2026
 
-**Entrepreneurship**
-Turning problems into ideas that can actually survive outside a classroom.
+Completed the six-week introductory programming programme based on Stanford's CS106A curriculum.
 
-**Research**
-Understanding a problem before rushing toward a solution.
+Covered programming fundamentals including:
+- Control flow and loops
+- Functions and decomposition
+- Lists and dictionaries
+- Graphics and computational problem-solving
 
-**Communication**
-Writing, presenting, researching, and explaining ideas clearly.
+---
 
-**Creative work**
-Because apparently solving algorithms wasn't enough, so I also write.
+## ADDITIONAL INTERESTS
 
-Let's connect via :
+Beyond my technical studies, I am interested in:
 
-**Email** - nathalie.adu-gyamfi@ashesi.edu.gh
-**LinkedIn** - https://www.linkedin.com/in/nathalie-adu-gyamfi
+- **Sports Analytics:** Applying statistics and data science to performance evaluation and decision-making in basketball.
+- **Technology Entrepreneurship:** Developing solutions that address practical problems and create measurable value.
+- **Research:** Using quantitative and qualitative methods to investigate complex questions.
+- **Product Management:** Connecting user needs, business objectives, and technical execution.
+
+---
+
+## CONTACT
+
+**Email:** nathalie.adu-gyamfi@ashesi.edu.gh
+
+**LinkedIn:** https://www.linkedin.com/in/nathalie-adu-gyamfi
+
+**GitHub:** https://github.com/nathalieadugyamfi
+
