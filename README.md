@@ -67,31 +67,10 @@ Contributed to research and product-related activities within an educational tec
 ---
 
 ## SELECTED PROJECTS
+Wnba_impact_uncertainty — Independent Research Project
+December 2026 – Present | Private Repository
 
-### Wnba_impact_uncertainty
-**Independent Statistical Research Project** | December 2026 – Present
-
-An ongoing quantitative research project investigating the reliability, uncertainty, and stability of WNBA player-impact estimates across multiple seasons.
-
-The research examines how playing-time exposure, player roles, statistical modelling approaches, and seasonal variation influence the interpretation of player-impact estimates and rankings.
-
-**Research question:**
-
-How reliable and stable are WNBA player-impact estimates across different seasons, playing-time exposures, player roles, and statistical modelling approaches?
-
-**Planned analytical areas:**
-- Descriptive and exploratory data analysis.
-- Statistical distributions and player-level comparisons.
-- Correlation and regression analysis.
-- Resampling and uncertainty estimation.
-- Model sensitivity and ranking stability.
-- Statistical visualisation and research reporting.
-
-**Tools:** R · Statistical Analysis · Data Visualisation · Git · GitHub
-
-*Research design and project development are underway.*
-
-**Focus:** Product Development · User Research · Entrepreneurship · Technology for Social Impact
+An ongoing quantitative research project investigating the reliability, uncertainty and stability of WNBA player-impact estimates across multiple seasons. The project combines statistical analysis, data exploration and reproducible research methods.
 
 ### Ole — Our Ladder, Extended
 **Founder | Education Technology & University Guidance**
